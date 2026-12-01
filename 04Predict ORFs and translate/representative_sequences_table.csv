@@ -1,0 +1,6 @@
+cluster_id,cluster_size,n_eligible,outlets,representative_id,outlet_id,length_bp,modal_length_bp,gc_content_pct,first_codon,last_codon,mean_jc69_distance,mean_raw_distance
+1,22,19,outlet_01;outlet_02;outlet_03;outlet_04;outlet_05;outlet_06;outlet_07;outlet_08,seq092_outlet_08,outlet_08,3615,3615,46.06,GTG,TAA,0.053455,0.051555
+2,17,14,outlet_01;outlet_02,seq068_outlet_01,outlet_01,3552,3552,38.94,TTG,TAA,0.062246,0.059701
+3,22,15,outlet_01;outlet_02;outlet_03;outlet_04;outlet_05;outlet_06;outlet_08,seq033_outlet_05,outlet_05,3507,3507,66.89,GTG,TGA,0.053038,0.051172
+4,22,15,outlet_01;outlet_02;outlet_03;outlet_04;outlet_05;outlet_06;outlet_07;outlet_08,seq074_outlet_05,outlet_05,3489,3489,64.63,TTG,TGA,0.056232,0.054133
+5,17,14,outlet_02;outlet_04;outlet_05;outlet_06;outlet_07;outlet_08,seq053_outlet_02,outlet_02,3564,3564,61.64,TTG,TGA,0.054839,0.052828

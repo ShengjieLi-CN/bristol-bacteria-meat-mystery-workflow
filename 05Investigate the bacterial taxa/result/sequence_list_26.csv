@@ -1,0 +1,27 @@
+tip_label,role,length_aa
+Cluster1_seq092_outlet_08,Representative (Cluster 1),1204
+Cluster2_seq068_outlet_01,Representative (Cluster 2),1183
+Cluster3_seq033_outlet_05,Representative (Cluster 3),1168
+Cluster4_seq074_outlet_05,Representative (Cluster 4),1162
+Cluster5_seq053_outlet_02,Representative (Cluster 5),1187
+WP_114328543.1_Brachybacterium_alimentarium,Reference,1162
+WP_193116781.1_Brachybacterium_tyrofermentans,Reference,1162
+WP_096798595.1_Brachybacterium_ginsengisoli,Reference,1162
+WP_065247378.1_Dermabacter_vaginalis,Reference,1161
+WP_012751038.1_Micrococcus_luteus,Reference,1168
+WP_184169854.1_Micrococcus_endophyticus,Reference,1168
+WP_135028799.1_Micrococcus_flavus,Reference,1168
+WP_278856784.1_Kocuria_palustris,Reference,1168
+WP_013582405.1_Bifidobacterium_longum,Reference,1187
+WP_251868742.1_Bifidobacterium_breve,Reference,1187
+WP_195546325.1_Bifidobacterium_adolescentis,Reference,1186
+WP_415694640.1_Gardnerella_vaginalis,Reference,1188
+WP_058011659.1_Lactiplantibacillus_plantarum,Reference,1204
+WP_260210480.1_Lactiplantibacillus_pentosus,Reference,1204
+WP_057706104.1_Lactiplantibacillus_xiangfangensis,Reference,1204
+WP_057807779.1_Pediococcus_ethanolidurans,Reference,1206
+WP_327759653.1_Staphylococcus_aureus,Reference,1183
+WP_031787941.1_Staphylococcus_argenteus,Reference,1183
+WP_161375408.1_Staphylococcus_epidermidis,Reference,1183
+WP_325889311.1_Mammaliicoccus_sciuri,Reference,1184
+WP_195184466.1_Escherichia_coli,Outgroup,1342

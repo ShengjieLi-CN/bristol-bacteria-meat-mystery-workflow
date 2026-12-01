@@ -1,0 +1,6 @@
+cluster_id,representative_id,dna_length_bp,gc_content_pct,first_codon,last_codon,frame0_longest_aa,frame1_longest_aa,frame2_longest_aa,best_frame,protein_length_aa,molecular_weight_da,isoelectric_point,gravy
+1,seq092_outlet_08,3615,46.06,GTG,TAA,1204,71,43,0,1204,134947.76,4.97,-0.4668
+2,seq068_outlet_01,3552,38.94,TTG,TAA,1183,57,44,0,1183,133217.88,4.91,-0.4343
+3,seq033_outlet_05,3507,66.89,GTG,TGA,1168,112,250,0,1168,128569.33,4.77,-0.3156
+4,seq074_outlet_05,3489,64.63,TTG,TGA,1162,120,173,0,1162,128066.85,4.75,-0.3448
+5,seq053_outlet_02,3564,61.64,TTG,TGA,1187,78,108,0,1187,131732.31,4.87,-0.4739

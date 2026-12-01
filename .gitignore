@@ -1,0 +1,18 @@
+# Windows / WSL metadata files
+*:Zone.Identifier
+Thumbs.db
+.DS_Store
+
+# RStudio / R temporary files
+.Rproj.user/
+.RData
+.Rhistory
+
+# Archives and temporary working notes
+*.zip
+诊断_*.md
+新建文件夹/
+03Select representative sequences/3. Select representative sequences.md
+06Align the sequences/06job_data/
+__pycache__/
+*.pyc
